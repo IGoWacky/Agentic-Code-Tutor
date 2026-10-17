@@ -19,6 +19,7 @@ coverage/
 *.db
 *.sqlite
 *.sqlite3
+*.tsbuildinfo
 .idea/
 .vscode/
 *.swp
